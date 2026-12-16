@@ -100,6 +100,8 @@ with st.sidebar:
 # HEADER & TABS
 # ==============================================================================
 st.title("📦 Sistem Prediksi Pengajuan Retur Pesanan E-Commerce")
+st.markdown("*Capstone Project Bimbingan Karir Data Science | Oleh: Yuda Fuji Hermansyah | A11.2023.14908*")
+st.divider()
 st.markdown(
     "Aplikasi ini memprediksi probabilitas suatu pesanan diajukan retur (`return_requested`) "
     "menggunakan **Pipeline Machine Learning Anti-Data Leakage** terbaik dari eksperimen 9 model."
