@@ -69,6 +69,7 @@ meta = load_metadata()
 with st.sidebar:
     st.title("📦 E-Commerce Return Predictor")
     st.caption("Capstone Project Bimbingan Karir Data Science — UDINUS 2026–2027")
+    st.markdown("**Nama:** Yuda Fuji Hermansyah  \n**NIM:** A11.2023.14908")
     st.divider()
 
     st.subheader("Model Terbaik Aktif")

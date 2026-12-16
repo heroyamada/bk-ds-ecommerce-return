@@ -1,6 +1,10 @@
 # Panduan Lengkap Penjelasan & Presentasi ke Dosen
 ## Capstone Project Bimbingan Karir Data Science — Prediksi Pengajuan Retur Pesanan E-Commerce
 
+**Nama:** Yuda Fuji Hermansyah  
+**NIM:** A11.2023.14908  
+**Universitas Dian Nuswantoro (UDINUS) — 2026–2027**
+
 Dokumen ini disusun khusus agar Anda dapat menjelaskan **setiap keputusan teknis secara logis, kritis, dan meyakinkan** kepada dosen/asisten penilai maupun dalam video presentasi YouTube berdurasi **10–15 menit**.
 
 ---

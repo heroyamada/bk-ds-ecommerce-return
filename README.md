@@ -1,6 +1,10 @@
 # Capstone Project Bimbingan Karir Data Science — Prediksi Pengajuan Retur Pesanan E-Commerce
 
-Proyek akhir *end-to-end* Data Science (Universitas Dian Nuswantoro — Bimbingan Karir 2026–2027) untuk memprediksi pengajuan retur pesanan e-commerce (`return_requested`) menggunakan dataset `BK_DS_Ecommerce_Return.csv`.
+**Nama:** Yuda Fuji Hermansyah  
+**NIM:** A11.2023.14908  
+**Program:** Bimbingan Karir Data Science — Universitas Dian Nuswantoro (2026–2027)
+
+Proyek akhir *end-to-end* Data Science untuk memprediksi pengajuan retur pesanan e-commerce (`return_requested`) menggunakan dataset `BK_DS_Ecommerce_Return.csv`.
 
 ## Struktur Repositori
 - `Capstone_BK_DS_Ecommerce_Return.ipynb` — Notebook lengkap Google Colab (EDA, Audit Kualitas Data, 9 Model = 3 Kategori × 3 Skenario, Interpretasi Feature Importance, dan Ekspor Model).
