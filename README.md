@@ -2,7 +2,8 @@
 
 **Nama:** Yuda Fuji Hermansyah  
 **NIM:** A11.2023.14908  
-**Program:** Bimbingan Karir Data Science — Universitas Dian Nuswantoro (2026–2027)
+**Program:** Bimbingan Karir Data Science — Universitas Dian Nuswantoro (2026–2027)  
+**Live Streamlit Cloud:** https://bk-ds-ecommerce-return-yuda.streamlit.app/
 
 Proyek akhir *end-to-end* Data Science untuk memprediksi pengajuan retur pesanan e-commerce (`return_requested`) menggunakan dataset `BK_DS_Ecommerce_Return.csv`.
 
