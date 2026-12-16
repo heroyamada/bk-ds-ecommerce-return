@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.env
+archive.zip
+SOAL_BIMBINGAN_KARIR_2026-2027.pdf
