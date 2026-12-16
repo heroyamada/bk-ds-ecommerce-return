@@ -352,16 +352,27 @@ with tab1:
 with tab2:
     st.subheader("Perbandingan 9 Variasi Model (3 Kategori × 3 Skenario)")
     comp_df = pd.DataFrame(meta["comparison_9_models"])
+
+    def style_9_models(row):
+        if row["Skenario"] == "3. Hyperparameter Tuning" and row["Model"] == "Random Forest":
+            return ["background-color: #0f766e; color: #ffffff; font-weight: bold;"] * len(row)
+        if row["Skenario"] == "1. Direct Modeling" and row["Model"] == "Random Forest":
+            return ["background-color: #991b1b; color: #ffffff;"] * len(row)
+        return [""] * len(row)
+
+    styled_comp = (
+        comp_df.style
+        .apply(style_9_models, axis=1)
+        .format({c: "{:.4f}" for c in ["Accuracy", "Precision", "Recall", "F1-Score", "ROC-AUC"]})
+    )
     st.dataframe(
-        comp_df.style.highlight_max(subset=["F1-Score", "Recall", "ROC-AUC"], color="#d1fae5"),
+        styled_comp,
         use_container_width=True,
         hide_index=True
     )
-
     st.caption(
-        "Catatan: Skor pada Skenario 1 (Direct Modeling) tinggi secara semu karena fitur target leakage "
-        "`return_reason` dan 5.842 baris duplikat tersembunyi belum dibersihkan. Pemilihan model terbaik "
-        "dilakukan pada Skenario Anti-Data Leakage (Skenario 2 & 3)."
+        "Hijau Teal = Model Terbaik Anti-Leakage (Random Forest Tuned, F1 = 0.7133). "
+        "Merah = Skor semu akibat Target Data Leakage (`return_reason`) & 5.842 duplikat tersembunyi pada Direct Modeling."
     )
 
     col_g1, col_g2 = st.columns(2)
